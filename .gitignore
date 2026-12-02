@@ -1,0 +1,8 @@
+.DS_Store
+Surveys/
+**/__pycache__/
+
+# Publish only the two final archival PDFs.
+Reports/Q4_2026_Experience_Report/output/*
+!Reports/Q4_2026_Experience_Report/output/CodeBeyond_Developer_Experience_Q4_2026_Final.pdf
+!Reports/Q4_2026_Experience_Report/output/CodeBeyond_PM_Experience_Q4_2026_Final.pdf
